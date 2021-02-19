@@ -9,6 +9,6 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **File path**: `common/lib/xmodule/xmodule/js/src/sequence/display.js` Line number 287
 
-[Link to PR](https://github.com/PakistanX/edx-platform/pull/22)
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/22)
 ***
 
