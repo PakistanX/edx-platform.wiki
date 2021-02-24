@@ -18,5 +18,21 @@ Following are the changes that we've made in the core code, writing here for doc
 **File path**: `lms/static/js/student_account/views/LoginView.js` Line number 148-149
 
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/23)
+
+**3. [EDE-1376](https://edlyio.atlassian.net/browse/EDE-1376) Showing modal to the user when they click on social login buttons**
+
+**Reason**: We can not avoid this core change because social button clicks are handle in the backbone so need to add the modal showing code in core files.
+
+**File path**: `lms/static/js/student_account/views/LoginView.js` Line number 178-179 & 186-189
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/24)
+
+**4. [EDE-1410](https://edlyio.atlassian.net/browse/EDE-1410) Reset password email formatting**
+
+**Reason**: Email button formatting is handled via core code so made a change to change the color of the button
+
+**File path**: `openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordreset/email/body.html` Line number 46-59
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/25)
 ***
 
