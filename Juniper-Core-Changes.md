@@ -36,3 +36,12 @@ Following are the changes that we've made in the core code, writing here for doc
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/25)
 ***
 
+**5. [EDE-1415](https://edlyio.atlassian.net/browse/EDE-1415) User progress tracking issue on Prod**
+
+**Reason**: Problem builder is not supported by edx, that is why it is not marked as completed unless we make this change
+
+**File path**: `edx-platform/openedx/features/course_experience/utils.py` Line number 201
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/26)
+***
+
