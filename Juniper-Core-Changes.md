@@ -45,7 +45,7 @@ Following are the changes that we've made in the core code, writing here for doc
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/26)
 ***
 
-**6. [EDE-1415](https://edlyio.atlassian.net/browse/PKX-96) Reset password email formatting**
+**6. [PKX-96](https://edlyio.atlassian.net/browse/PKX-96) Reset password email formatting**
 
 **Reason**: Need to display the original error message when the user attempts to click the reset button multiple times 
 
