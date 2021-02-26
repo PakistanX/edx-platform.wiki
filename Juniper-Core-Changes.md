@@ -45,3 +45,14 @@ Following are the changes that we've made in the core code, writing here for doc
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/26)
 ***
 
+**6. [EDE-1415](https://edlyio.atlassian.net/browse/PKX-96) Reset password email formatting**
+
+**Reason**: Need to display the original error message when the user attempts to click the reset button multiple times 
+
+**File path**: `lms/static/js/student_account/views/account_settings_fields.js` Line number 187
+
+**File path**: `lms/static/js/views/fields.js` Line number 170, 181-185
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/28)
+***
+
