@@ -56,3 +56,11 @@ Following are the changes that we've made in the core code, writing here for doc
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/28)
 ***
 
+**7. [PKX-112](https://edlyio.atlassian.net/browse/PKX-112) Make breadcrumbs on course about page clickable**
+
+**Reason**: Need to call overridden `course_about` and `courses` views
+
+**File path**: `lms/urls.py` Line number 60-62, 106, 338-341, 344-351
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/29)
+***
