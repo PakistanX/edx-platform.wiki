@@ -40,9 +40,9 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **Reason**: Problem builder is not supported by edx, that is why it is not marked as completed unless we make this change
 
-**File path**: `edx-platform/openedx/features/course_experience/utils.py` Line number 201
+**File path**: `edx-platform/openedx/features/course_experience/utils.py` Line number 201-204
 
-**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/26)
+**Link to PR**: [Link to PR-1](https://github.com/PakistanX/edx-platform/pull/26)  [Link to PR-2](https://github.com/PakistanX/edx-platform/pull/35) 
 ***
 
 **6. [PKX-96](https://edlyio.atlassian.net/browse/PKX-96) Reset password email formatting**
