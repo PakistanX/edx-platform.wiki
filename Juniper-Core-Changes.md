@@ -9,7 +9,7 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **File path**: `common/lib/xmodule/xmodule/js/src/sequence/display.js` Line number 287
 
-**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/22)
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/22) and [PR 40](https://github.com/PakistanX/edx-platform/pull/40)
 
 **2. [EDE-1376](https://edlyio.atlassian.net/browse/EDE-1376) Customize success message on password reset form**
 
@@ -58,9 +58,24 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **7. [PKX-112](https://edlyio.atlassian.net/browse/PKX-112) Make breadcrumbs on course about page clickable**
 
-**Reason**: This is not exactly a core change, rather change of a core change. It is required to make sure that `pakx_url_patterns` are added at the start of the `urlpatterns` list. Otherwise, Django would first match the core edx urlpatterns. We want our overridden url patterns to be matched first.
+**Reason**: This is not exactly a core change, rather a change of a core change. It is required to make sure that `pakx_url_patterns` are added at the start of the `urlpatterns` list. Otherwise, Django would first match the core edx urlpatterns. We want our overridden URL patterns to be matched first.
 
 **File path**: `lms/urls.py` Line number 179-181
 
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/29)
+***
+
+**8. [PKX-165](https://edlyio.atlassian.net/browse/PKX-165) Drag and drop UI changes**
+
+**Reason**: Need to use the cloned version of Drag&Drop XBlock
+
+**File path**: `requirements/edx/base.txt` Line number 248
+
+**File path**: `requirements/edx/development.txt` Line number 326
+
+**File path**: `requirements/edx/github.in` Line number 100
+
+**File path**: `requirements/edx/testing.txt` Line number 302
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/40)
 ***
