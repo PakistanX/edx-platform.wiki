@@ -40,9 +40,9 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **Reason**: Problem builder is not supported by edx, that is why it is not marked as completed unless we make this change
 
-**File path**: `edx-platform/openedx/features/course_experience/utils.py` Line number 201-204
+**File path**: `edx-platform/openedx/features/course_experience/utils.py` Line number 201-206
 
-**Link to PR**: [Link to PR-1](https://github.com/PakistanX/edx-platform/pull/26)  [Link to PR-2](https://github.com/PakistanX/edx-platform/pull/35) 
+**Link to PR**: [Link to PR-1](https://github.com/PakistanX/edx-platform/pull/26),  [Link to PR-2](https://github.com/PakistanX/edx-platform/pull/35) 
 ***
 
 **6. [PKX-96](https://edlyio.atlassian.net/browse/PKX-96) Reset password email formatting**
@@ -67,7 +67,7 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **8. [PKX-165](https://edlyio.atlassian.net/browse/PKX-165) Drag and drop UI changes**
 
-**Reason**: Need to use the cloned version of Drag&Drop XBlock
+**Reason**: Updated UI of Drag&Drop XBlock and updated requirements to use cloned version
 
 **File path**: `requirements/edx/base.txt` Line number 248
 
@@ -76,6 +76,25 @@ Following are the changes that we've made in the core code, writing here for doc
 **File path**: `requirements/edx/github.in` Line number 100
 
 **File path**: `requirements/edx/testing.txt` Line number 302
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/40)
+***
+
+**9. [PKX-180](https://edlyio.atlassian.net/browse/PKX-180) Add Image Explore & Update py2neo**
+
+**Reason**: Added Image Explorer XBlock in requirements, progress list & updated py2neo because of breakage on `Juniper`
+
+**File path**: `openedx/features/course_experience/utils.py` Line number 204-206
+
+**File path**: `requirements/edx/base.in` Line number 15 (removed)
+
+**File path**: `requirements/edx/base.txt` Line number 16 & 24
+
+**File path**: `requirements/edx/development.txt` Line number 15 & 24
+
+**File path**: `requirements/edx/github.in` Line number 62
+
+**File path**: `requirements/edx/testing.txt` Line number 15 & 24
 
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/40)
 ***
