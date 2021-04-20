@@ -107,11 +107,11 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **File path**: `openedx/features/course_experience/utils.py` Line number 206 - 208
 
-**File path**: `requirements/edx/base.txt` Line number 24
+**File path**: `requirements/edx/base.txt` Line number 24-25, 255
 
-**File path**: `requirements/edx/development.txt` 24
+**File path**: `requirements/edx/development.txt` 24-25, 333
 
-**File path**: `requirements/edx/testing.txt` Line number 24
+**File path**: `requirements/edx/testing.txt` Line number 24-25. 311
 
-**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/48)
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/48) [Link to PR 2](https://github.com/PakistanX/edx-platform/pull/49)
 ***
