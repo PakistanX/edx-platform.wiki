@@ -98,3 +98,20 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/40)
 ***
+
+**10. [PKX-201](https://edlyio.atlassian.net/browse/PKX-201) Adventure XBlock custom modifications
+
+**Reason**: Added adventure XBlock in progress list, `ADVANCED_PROBLEM_TYPES` list, and requirements
+
+**File path**: `cms/envs/common.py` Line number 1707-1720
+
+**File path**: `openedx/features/course_experience/utils.py` Line number 206 - 208
+
+**File path**: `requirements/edx/base.txt` Line number 24
+
+**File path**: `requirements/edx/development.txt` 24
+
+**File path**: `requirements/edx/testing.txt` Line number 24
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/48)
+***
