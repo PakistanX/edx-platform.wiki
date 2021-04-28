@@ -115,3 +115,11 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/48) [Link to PR 2](https://github.com/PakistanX/edx-platform/pull/49)
 ***
+
+**11. [PKX-188](https://edlyio.atlassian.net/browse/PKX-188) Profile navigation error fix on the Course overview tab
+
+**Reason**: Needed to add check in `main.js` and overriding that file didn't work.
+
+**File path**: `lms/static/js/main.js` Line number 28
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/54) ***
