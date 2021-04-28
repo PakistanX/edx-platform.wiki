@@ -99,7 +99,7 @@ Following are the changes that we've made in the core code, writing here for doc
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/40)
 ***
 
-**10. [PKX-201](https://edlyio.atlassian.net/browse/PKX-201) Adventure XBlock custom modifications
+10. [PKX-201](https://edlyio.atlassian.net/browse/PKX-201) Adventure XBlock custom modifications
 
 **Reason**: Added adventure XBlock in progress list, `ADVANCED_PROBLEM_TYPES` list, and requirements
 
@@ -116,7 +116,7 @@ Following are the changes that we've made in the core code, writing here for doc
 **Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/48) [Link to PR 2](https://github.com/PakistanX/edx-platform/pull/49)
 ***
 
-**11. [PKX-188](https://edlyio.atlassian.net/browse/PKX-188) Profile navigation error fix on the Course overview tab
+11. [PKX-188](https://edlyio.atlassian.net/browse/PKX-188) Profile navigation error fix on the Course overview tab
 
 **Reason**: Needed to add check in `main.js` and overriding that file didn't work.
 
