@@ -122,4 +122,13 @@ Following are the changes that we've made in the core code, writing here for doc
 
 **File path**: `lms/static/js/main.js` Line number 28
 
-**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/54) ***
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/54)
+
+12. [PKX-302](https://edlyio.atlassian.net/browse/PKX-302) Discovery on Figures
+
+**Reason**: To disable pylint rule to ignore class & function level docstring missing.
+
+**File path**: `pylintrc` Line number 364, 365, spaces from other lines were removed by `pyCharm` can be ignored
+
+**Link to PR**: [Link to PR](https://github.com/PakistanX/edx-platform/pull/71)
+
